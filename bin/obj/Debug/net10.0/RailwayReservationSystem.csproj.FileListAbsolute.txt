@@ -1,0 +1,8 @@
+C:\Users\Ruban\Desktop\Railway_Reservation_System\RailwayReservationSystem\obj\Debug\net10.0\RailwayReservationSystem.csproj.AssemblyReference.cache
+C:\Users\Ruban\Desktop\Railway_Reservation_System\RailwayReservationSystem\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Ruban\Desktop\Railway_Reservation_System\RailwayReservationSystem\obj\Debug\net10.0\RailwayReservationSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ruban\Desktop\Railway_Reservation_System\RailwayReservationSystem\obj\Debug\net10.0\RailwayReservationSystem.AssemblyInfoInputs.cache
+C:\Users\Ruban\Desktop\Railway_Reservation_System\RailwayReservationSystem\obj\Debug\net10.0\RailwayReservationSystem.AssemblyInfo.cs
+C:\Users\Ruban\Desktop\Railway_Reservation_System\RailwayReservationSystem\obj\Debug\net10.0\RailwayReservationSystem.csproj.CoreCompileInputs.cache
+C:\Users\Ruban\Desktop\Railway_Reservation_System\RailwayReservationSystem\obj\Debug\net10.0\RailwayReservationSystem.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ruban\Desktop\Railway_Reservation_System\RailwayReservationSystem\obj\Debug\net10.0\RailwayReservationSystem.MvcApplicationPartsAssemblyInfo.cache
